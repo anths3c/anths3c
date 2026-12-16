@@ -1,4 +1,4 @@
-![anths3c · Anthony Zamora Martínez · Ciberseguridad, Blue Team y seguridad en IA](./assets/profile-editor-tux.svg)
+![anths3c · Anthony Zamora Martínez · Ciberseguridad, Blue Team y seguridad en IA](./assets/profile-editor-tux-v2.svg)
 
 <p align="center">
 <a href="https://www.linkedin.com/in/anthony-zamora-mart%C3%ADnez-5382b9235/"><img alt="LinkedIn · Anthony Zamora" src="https://img.shields.io/badge/LinkedIn-Anthony_Zamora-75469E?style=flat-square"/></a>
