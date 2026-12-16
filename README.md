@@ -1,4 +1,4 @@
-![Anthony Zamora Martínez · anths3c · Detección y análisis de amenazas](./assets/anths3c-violet.svg)
+![Anthony Zamora Martínez · anths3c · Detección y análisis de amenazas](./assets/anths3c-monogram.svg)
 
 <p align="center">
   <strong>Valencia, España</strong> &nbsp; · &nbsp;
