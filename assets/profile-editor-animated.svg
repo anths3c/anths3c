@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="title desc">
+<title id="title">anths3c · Anthony Zamora Martínez</title>
+<desc id="desc">Perfil de ciberseguridad. Blue Team, análisis de amenazas y seguridad en inteligencia artificial. Valencia, España.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#110b1c"/><stop offset="1" stop-color="#25113c"/></linearGradient><radialGradient id="glow"><stop stop-color="#793cb7" stop-opacity=".3"/><stop offset="1" stop-color="#793cb7" stop-opacity="0"/></radialGradient><clipPath id="typing"><rect x="40" y="310" width="0" height="38"><animate attributeName="width" values="0;780;780;0;0" keyTimes="0;.48;.82;.96;1" dur="6s" repeatCount="indefinite"/></rect></clipPath></defs>
+<rect x="1" y="1" width="998" height="418" rx="14" fill="url(#bg)" stroke="#634581"/>
+<path d="M15 1H985Q999 1 999 15V44H1V15Q1 1 15 1" fill="#21152f"/>
+<circle cx="23" cy="23" r="5" fill="#bf7caf"/><circle cx="42" cy="23" r="5" fill="#e1be87"/><circle cx="61" cy="23" r="5" fill="#a9c7aa"/>
+<g font-family="DejaVu Sans Mono,monospace">
+<text x="84" y="28" fill="#ccb8dd" font-size="13">anths3c / README.md</text>
+<text x="914" y="28" fill="#947ca9" font-size="12">UTF-8</text>
+<ellipse cx="227" cy="187" rx="230" ry="140" fill="url(#glow)"/>
+<text x="40" y="102" font-size="13" letter-spacing="2" fill="#c89cf2">ANTHONY ZAMORA MARTÍNEZ</text>
+<text x="35" y="187" fill="#faf6ff" font-size="75" font-weight="bold" letter-spacing="-5">anths<tspan fill="#c48aff">3</tspan>c</text>
+<text x="40" y="227" fill="#d4c2e8" font-size="16">CIBERSEGURIDAD · BLUE TEAM</text>
+<text x="40" y="257" fill="#a895bc" font-size="14">Valencia, España</text>
+<path d="M429 74V286" stroke="#674284" stroke-opacity=".6"/>
+<text x="461" y="91" fill="#9e85b5" font-size="13">profile.yml</text>
+<g font-size="15" fill="#d9cae6">
+<text x="461" y="130"><tspan fill="#a58bbd">01  </tspan><tspan fill="#cf9fff">name</tspan>: Anthony Zamora</text>
+<text x="461" y="158"><tspan fill="#a58bbd">02  </tspan><tspan fill="#cf9fff">interests</tspan>:</text>
+<text x="461" y="186"><tspan fill="#a58bbd">03  </tspan>  - Detección de amenazas</text>
+<text x="461" y="214"><tspan fill="#a58bbd">04  </tspan>  - Respuesta a incidentes</text>
+<text x="461" y="242"><tspan fill="#a58bbd">05  </tspan>  - Seguridad en IA</text>
+<text x="461" y="270"><tspan fill="#a58bbd">06  </tspan><tspan fill="#cf9fff">next_step</tspan>: Analista SOC N1</text>
+</g>
+<g clip-path="url(#typing)" font-size="21" fill="#c48aff">
+<text x="40" y="338" opacity="1">$ Linux · Wazuh · Análisis de amenazas<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;.3333;.6667;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/></text>
+<text x="40" y="338" opacity="0">$ Python · Bash · Automatización<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.3333;.6667;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/></text>
+<text x="40" y="338" opacity="0">$ Blue Team · SOC · AI Security<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;.3333;.6667;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/></text>
+</g>
+<path d="M1 369H999" stroke="#503366"/>
+<text x="24" y="398" fill="#cba3ee" font-size="13">● Linux + Wazuh</text>
+<text x="735" y="398" fill="#bba2ce" font-size="13">aprendiendo y construyendo</text>
+</g></svg>
