@@ -1,105 +1,31 @@
-<div align="center">
+![Anthony Zamora Martínez · anths3c · Detección y análisis de amenazas](./assets/anths3c.svg)
 
-# Hola, soy Anthony 👋
+<p align="center">
+  <strong>Valencia, España</strong> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/anthony-zamora-mart%C3%ADnez-5382b9235/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://github.com/anths3c/anthwatch-soc-lab">Laboratorio SOC</a> &nbsp; · &nbsp;
+  <a href="https://github.com/anths3c/ai-security">Seguridad en IA</a>
+</p>
 
-### Sistemas, Redes y Ciberseguridad
+Soy Anthony. En mi laboratorio con **Linux y Wazuh** escribo reglas de detección y pongo a prueba las alertas con conexiones reales. Documento qué ocurrió, qué evidencias encontré y qué dudas quedan por resolver.
 
-📍 Valencia, España
+## Tres fallos y un acceso correcto en 23 segundos
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-anthlab.github.io-00d4aa?style=flat-square&logo=github&logoColor=white)](https://anthlab.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anthony_Zamora-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anthony-zamora-martínez-5382b9235)
+¿Alguien ha conseguido entrar o el usuario se ha equivocado de contraseña? Para investigar esa secuencia creé la regla `100100` de Wazuh, que relaciona los intentos SSH de una misma cuenta e IP.
 
-</div>
+Al repetir la prueba con `auth.log`, descubrí que **rsyslog agrupaba mensajes repetidos**. Corregí la configuración y comprobé que Wazuh recibía cada intento por separado.
 
----
+**[Leer el caso completo →](https://github.com/anths3c/anthwatch-soc-lab/blob/main/docs/casos/003-ssh-fallos-seguidos-de-exito.md)** &nbsp; · &nbsp; [Ver las pruebas con auth.log](https://github.com/anths3c/anthwatch-soc-lab/tree/main/docs/validaciones/caso-003-auth-log)
 
-## 👨‍💻 Sobre mí
+## Proyectos
 
-Soy técnico superior en **ASIR** y **DAW**.
+| Proyecto | Qué encontrarás |
+| :--- | :--- |
+| **[Anthwatch SOC Lab](https://github.com/anths3c/anthwatch-soc-lab)** | Reglas de Wazuh, pruebas de correlación y análisis de alertas en tres máquinas Ubuntu. |
+| **[Anthwatch Triage Agent](https://github.com/anths3c/anthwatch-triage-agent)** | Un prototipo que usa Qwen3 en local para clasificar eventos SSH sintéticos. Python contrasta la respuesta con los registros originales. |
+| **[Vigía](https://github.com/anths3c/vigia-anthwatch)** | Una aplicación con FastAPI, SQLite y Docker para investigar incidencias simuladas y documentar su evolución. |
+| **[AI Security](https://github.com/anths3c/ai-security)** | Mis apuntes y ejercicios en español sobre aprendizaje automático, redes neuronales y seguridad en IA. |
 
-Actualmente estoy cursando la **Especialización en Ciberseguridad en Entornos de las Tecnologías de la Información** en CIPFP Cheste.
+## Formación
 
-Me interesa especialmente la **ciberseguridad defensiva, redes y sistemas**, y actualmente estoy ampliando mis conocimientos mientras preparo la certificación **CCNA**.
-
-Mi objetivo es conseguir experiencia profesional en el sector y seguir desarrollando proyectos relacionados con ciberseguridad.
-
----
-
-## 🛠️ Tecnologías
-
-**Sistemas y redes**
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-
-**Scripting y desarrollo**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-## 📚 Actualmente aprendiendo
-
-- 🛡️ Ciberseguridad
-- 🌐 Redes y administración de sistemas
-- 📡 CCNA 200-301
-- 🐧 Linux y Bash
-- 🔍 Análisis de tráfico y logs
-- 🔐 Bastionado de sistemas
-
----
-
-## 🚀 Proyectos
-
-### 🔐 Cybersecurity Toolkit
-
-Toolkit de ciberseguridad desarrollado para practicar Python y conceptos básicos de seguridad.
-
-Actualmente incluye:
-
-- Generador de contraseñas
-
-Próximos módulos:
-
-- Analizador de contraseñas
-- Analizador de IP y red
-- Analizador de URL
-- Verificador de integridad de archivos
-- Analizador de logs
-
-### 📊 SOC Log Analyzer
-
-Proyecto orientado al análisis de logs y detección de eventos de seguridad, con el objetivo de acercarme al funcionamiento de un entorno **SOC**.
-
----
-
-## 📜 Certificaciones
-
-| Certificación | Estado |
-|---|---|
-| Cisco CCNA 200-301 | 🟡 En progreso |
-| CompTIA Security+ | ⚪ Objetivo 2027–2028 |
-
----
-
-## 📊 GitHub
-
-<div align="center">
-
-![Anthony's GitHub Stats](https://github-readme-stats.vercel.app/api?username=anthlab&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=anthlab&layout=compact&theme=github_dark&hide_border=true)
-
-</div>
-
----
-
-<div align="center">
-
-Buscando seguir aprendiendo y ganar experiencia en **ciberseguridad, sistemas y redes**.
-
-</div>
+Soy técnico superior en **ASIR y DAW**. Curso la especialización en Ciberseguridad en el **CIPFP Cheste** y preparo la **OSCP** para entender mejor las técnicas de ataque y reconocer su rastro en los registros.
