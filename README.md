@@ -1,4 +1,4 @@
-![Anthony Zamora Martínez · anths3c · Detección y análisis de amenazas](./assets/anths3c-monogram.svg)
+![Anthony Zamora Martínez · anths3c · Detección y análisis de amenazas](./assets/anths3c-waves.svg)
 
 <p align="center">
   <strong>Valencia, España</strong> &nbsp; · &nbsp;
@@ -49,6 +49,6 @@ Mi próximo objetivo es trabajar como **analista SOC N1**. Quiero aprender a pri
 
 ## Actividad en GitHub
 
-[![Contribuciones diarias de anths3c durante los últimos 30 días](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=anths3c&days=30&bg_color=0b1c2e&color=cbdfee&line=63f4d0&point=ffffff&area=true&area_color=258b88&hide_border=true&custom_title=Contribuciones%20diarias%20%C2%B7%20%C3%9Altimos%2030%20d%C3%ADas)](https://github.com/anths3c#js-contribution-activity-description)
+[![Contribuciones diarias de anths3c durante los últimos 30 días](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=anths3c&days=30&bg_color=180b30&color=e1d6f5&line=c48aff&point=faf6ff&area=true&area_color=8536ec&hide_border=true&custom_title=Contribuciones%20diarias%20%C2%B7%20%C3%9Altimos%2030%20d%C3%ADas)](https://github.com/anths3c#js-contribution-activity-description)
 
 [Ver el calendario anual en GitHub ↗](https://github.com/anths3c#js-contribution-activity-description)
