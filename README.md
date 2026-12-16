@@ -1,4 +1,6 @@
-![anths3c · Anthony Zamora Martínez · Ciberseguridad, Blue Team y seguridad en IA](./assets/profile-editor-tux-v2.svg)
+![anths3c · Tux y perfil de Anthony Zamora Martínez. Ciberseguridad defensiva en Valencia.](./assets/editor.svg)
+
+![Linux, Wazuh y análisis de amenazas · Python y Bash · Blue Team y seguridad en IA](./assets/typing.svg)
 
 <p align="center">
 <a href="https://www.linkedin.com/in/anthony-zamora-mart%C3%ADnez-5382b9235/"><img alt="LinkedIn · Anthony Zamora" src="https://img.shields.io/badge/LinkedIn-Anthony_Zamora-75469E?style=flat-square"/></a>
@@ -6,47 +8,31 @@
 <a href="https://github.com/anths3c?tab=repositories"><img alt="Explorar mis repositorios" src="https://img.shields.io/badge/GitHub-Repositorios-4E2D6D?style=flat-square&amp;logo=github&amp;logoColor=E1D6F5"/></a>
 </p>
 
-## `$ whoami`
+## $ whoami
+
+![Laboratorio de Linux y Wazuh con vistas a un atardecer en Valencia. Objetivo profesional de analista SOC N1.](./assets/shell.svg)
+
+<details>
+<summary>Sobre mí, formación y objetivos</summary>
 
 Soy Anthony y me interesa especialmente la **ciberseguridad defensiva**. Disfruto reconstruyendo qué ha pasado en un sistema a partir de sus registros y entendiendo qué señales permiten detectar una amenaza.
 
 En mi laboratorio de **Linux y Wazuh** analizo registros, escribo reglas de detección e investigo alertas. Uso **Python y Bash** para automatizar tareas y documento cómo compruebo mis hipótesis y qué conclusiones puedo sacar de las evidencias.
 
-<details open>
-<summary><strong>Ver formación y objetivos profesionales</strong></summary>
-
-![Formación y objetivos. ASIR y DAW completados. Especialización en Ciberseguridad en CIPFP Cheste, OSCP en preparación y aprendizaje de AI Security. Mi objetivo es trabajar como analista SOC N1 y avanzar hacia la investigación de amenazas y la seguridad de sistemas de IA.](./assets/profile-terminal.svg)
+Soy técnico superior en **ASIR y DAW**. Curso la especialización en Ciberseguridad en el **CIPFP Cheste** y preparo la **OSCP**. Quiero empezar como analista SOC N1 y avanzar hacia la investigación de amenazas y la seguridad de los sistemas de IA.
 
 </details>
 
-## `$ cat tech-stack.yml`
+<h2 align="center">$ cat tech-stack.yml</h2>
 
-Las insignias enlazan a mis repositorios relacionados con cada tecnología.
+<table>
+<tr><td colspan="2"><code>anths3c@linux:~$ cat tech-stack.yml</code></td></tr>
+<tr><td width="50%" valign="top"><code>├─ sistemas/</code><br><br><a href="https://github.com/anths3c/anthwatch-soc-lab"><img height="38" alt="Linux" title="Linux" src="https://skillicons.dev/icons?i=linux"></a> &nbsp; <a href="https://github.com/anths3c/anthwatch-soc-lab"><img height="38" alt="Ubuntu" title="Ubuntu" src="https://skillicons.dev/icons?i=ubuntu"></a> &nbsp; <a href="https://github.com/anths3c/anthwatch-soc-lab"><img height="38" alt="Wazuh" title="Wazuh" src="https://img.shields.io/badge/Wazuh-322047?style=for-the-badge"></a><br><sub>Linux · Ubuntu · Wazuh</sub></td><td width="50%" valign="top"><code>├─ datos/</code><br><br><a href="https://github.com/anths3c/vigia-anthwatch"><img height="38" alt="SQLite" title="SQLite" src="https://skillicons.dev/icons?i=sqlite"></a> &nbsp; <a href="https://github.com/anths3c/neuroforge"><img height="38" alt="Jupyter" title="Jupyter" src="https://img.shields.io/badge/Jupyter-322047?style=for-the-badge&amp;logo=jupyter"></a><br><sub>SQLite · Jupyter</sub></td></tr>
+<tr><td width="50%" valign="top"><code>├─ infraestructura/</code><br><br><a href="https://github.com/anths3c/vigia-anthwatch"><img height="38" alt="Docker" title="Docker" src="https://skillicons.dev/icons?i=docker"></a> &nbsp; <a href="https://github.com/anths3c/vigia-anthwatch"><img height="38" alt="NGINX" title="NGINX" src="https://skillicons.dev/icons?i=nginx"></a><br><sub>Docker · NGINX</sub></td><td width="50%" valign="top"><code>├─ desarrollo/</code><br><br><a href="https://github.com/anths3c?tab=repositories"><img height="38" alt="Git" title="Git" src="https://skillicons.dev/icons?i=git"></a> &nbsp; <a href="https://github.com/anths3c?tab=repositories"><img height="38" alt="GitHub" title="GitHub" src="https://skillicons.dev/icons?i=github"></a> &nbsp; <a href="https://github.com/anths3c?tab=repositories"><img height="38" alt="VS Code" title="VS Code" src="https://skillicons.dev/icons?i=vscode"></a><br><sub>Git · GitHub · VS Code</sub></td></tr>
+<tr><td width="50%" valign="top"><code>├─ programación/</code><br><br><a href="https://github.com/anths3c/python-fundamentals"><img height="38" alt="Python" title="Python" src="https://skillicons.dev/icons?i=python"></a> &nbsp; <a href="https://github.com/anths3c/anthwatch-soc-lab"><img height="38" alt="Bash" title="Bash" src="https://skillicons.dev/icons?i=bash"></a> &nbsp; <a href="https://github.com/anths3c/vigia-anthwatch"><img height="38" alt="FastAPI" title="FastAPI" src="https://skillicons.dev/icons?i=fastapi"></a><br><sub>Python · Bash · FastAPI</sub></td><td width="50%" valign="top"><code>├─ IA local/</code><br><br><a href="https://github.com/anths3c/anthwatch-triage-agent"><img height="38" alt="Ollama" title="Ollama" src="https://img.shields.io/badge/Ollama-322047?style=for-the-badge&amp;logo=ollama"></a><br><sub>Ollama</sub></td></tr>
+</table>
 
-**Seguridad y sistemas**
-
-[![Wazuh](https://img.shields.io/badge/Wazuh-4E2D6D?style=for-the-badge)](https://github.com/anths3c/anthwatch-soc-lab)
-[![Linux](https://img.shields.io/badge/Linux-21152F?style=for-the-badge&logo=linux&logoColor=FCC624)](https://github.com/anths3c/anthwatch-soc-lab)
-[![Ubuntu](https://img.shields.io/badge/Ubuntu-21152F?style=for-the-badge&logo=ubuntu&logoColor=E95420)](https://github.com/anths3c/anthwatch-soc-lab)
-[![Docker](https://img.shields.io/badge/Docker-21152F?style=for-the-badge&logo=docker&logoColor=2496ED)](https://github.com/anths3c/vigia-anthwatch)
-[![NGINX](https://img.shields.io/badge/NGINX-21152F?style=for-the-badge&logo=nginx&logoColor=42CF7B)](https://github.com/anths3c/vigia-anthwatch)
-
-**Programación y datos**
-
-[![Python](https://img.shields.io/badge/Python-21152F?style=for-the-badge&logo=python&logoColor=60B5F8)](https://github.com/anths3c/python-fundamentals)
-[![Bash](https://img.shields.io/badge/Bash-21152F?style=for-the-badge&logo=gnubash&logoColor=63F4D0)](https://github.com/anths3c/anthwatch-soc-lab)
-[![FastAPI](https://img.shields.io/badge/FastAPI-21152F?style=for-the-badge&logo=fastapi&logoColor=46D6BD)](https://github.com/anths3c/vigia-anthwatch)
-[![SQLite](https://img.shields.io/badge/SQLite-21152F?style=for-the-badge&logo=sqlite&logoColor=77C9F1)](https://github.com/anths3c/vigia-anthwatch)
-[![Ollama](https://img.shields.io/badge/Ollama-21152F?style=for-the-badge&logo=ollama&logoColor=FFFFFF)](https://github.com/anths3c/anthwatch-triage-agent)
-
-**Herramientas de desarrollo**
-
-[![Git](https://img.shields.io/badge/Git-21152F?style=for-the-badge&logo=git&logoColor=F05032)](https://github.com/anths3c?tab=repositories)
-[![GitHub](https://img.shields.io/badge/GitHub-21152F?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/anths3c?tab=repositories)
-[![VS Code](https://img.shields.io/badge/VS%20Code-4E2D6D?style=for-the-badge)](https://github.com/anths3c?tab=repositories)
-[![Jupyter](https://img.shields.io/badge/Jupyter-21152F?style=for-the-badge&logo=jupyter&logoColor=F37626)](https://github.com/anths3c/neuroforge)
-
-## `$ git log` · Actividad en GitHub
+## $ git log · Actividad en GitHub
 
 [![Contribuciones diarias de anths3c durante los últimos 30 días](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=anths3c&days=30&bg_color=180b30&color=e1d6f5&line=c48aff&point=faf6ff&area=true&area_color=8536ec&hide_border=true&custom_title=Contribuciones%20diarias%20%C2%B7%20%C3%9Altimos%2030%20d%C3%ADas)](https://github.com/anths3c#js-contribution-activity-description)
 
