@@ -1,0 +1,45 @@
+name: Sincronizar estrellas públicas
+on:
+  schedule:
+    - cron: '27 6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/stars.yml']
+permissions:
+  contents: write
+jobs:
+  stars:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Leer solo favoritos públicos y actualizar el bloque
+        run: |
+          python3 - <<'PY'
+          import json, re, urllib.request
+          from pathlib import Path
+          url = 'https://api.github.com/users/anths3c/starred?sort=created&direction=desc&per_page=100'
+          with urllib.request.urlopen(url, timeout=30) as response:
+              items = json.load(response)
+          assert isinstance(items, list)
+          names = [r['full_name'] for r in items if r['private'] is False]
+          assert all(re.fullmatch(r'[\w.-]+/[\w.-]+', n) for n in names)
+          path = Path('README.md')
+          md = path.read_text()
+          start, end = '<!-- stars:start -->', '<!-- stars:end -->'
+          assert md.count(start) == md.count(end) == 1
+          before, rest = md.split(start)
+          _, after = rest.split(end)
+          lines = ['## $ ls · Repositorios destacados', ''] if names else []
+          lines += [f'- [**{name}**](https://github.com/{name})' for name in names[:6]]
+          if len(names) > 6:
+              lines += ['', '[Ver todas las estrellas](https://github.com/anths3c?tab=stars)']
+          path.write_text(before + '\n'.join([start, *lines, end]) + after)
+          PY
+          git diff --quiet -- README.md && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Sincroniza las estrellas públicas de anths3c' -- README.md
+          git push origin HEAD:main
