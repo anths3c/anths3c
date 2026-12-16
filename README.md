@@ -39,14 +39,15 @@ Soy técnico superior en **ASIR y DAW**. Curso la especialización en Cibersegur
 <tr><td width="50%" valign="top"><code>├─ detección_y_análisis/</code><br><br><a href="https://github.com/anths3c/anthwatch-soc-lab"><img height="28" alt="MITRE ATT&CK" title="MITRE ATT&CK" src="https://img.shields.io/badge/MITRE%20ATT%26CK-322047?style=for-the-badge"></a> &nbsp; <a href="https://github.com/anths3c/anthwatch-soc-lab"><img height="28" alt="SIEM" title="SIEM" src="https://img.shields.io/badge/SIEM-322047?style=for-the-badge"></a><br><sub>Correlación de alertas y análisis de registros</sub></td><td width="50%" valign="top"><code>├─ acceso_y_registros/</code><br><br><a href="https://github.com/anths3c/anthwatch-soc-lab"><img height="28" alt="SSH" title="SSH" src="https://img.shields.io/badge/SSH-322047?style=for-the-badge"></a> &nbsp; <a href="https://github.com/anths3c/anthwatch-soc-lab"><img height="28" alt="rsyslog" title="rsyslog" src="https://img.shields.io/badge/rsyslog-322047?style=for-the-badge"></a><br><sub>Acceso remoto y recogida de eventos</sub></td></tr>
 </table>
 
+<!-- stars:start -->
 ## $ ls · Repositorios destacados
 
-| Repositorio | Qué encontrarás |
-| :--- | :--- |
-| [**Anthwatch SOC Lab**](https://github.com/anths3c/anthwatch-soc-lab) | Cómo detecto con Wazuh un acceso SSH correcto tras varios intentos fallidos y compruebo que la regla funciona. |
-| [**Anthwatch Triage Agent**](https://github.com/anths3c/anthwatch-triage-agent) | Prototipo en Python que usa Qwen3 en local para analizar alertas SSH simuladas. |
-| [**Vigía**](https://github.com/anths3c/vigia-anthwatch) | Aplicación web con FastAPI y SQLite para investigar incidencias, tomar notas y seguir cada caso. |
-| [**AI Security**](https://github.com/anths3c/ai-security) | Mis apuntes y ejercicios sobre aprendizaje automático, redes neuronales y seguridad en IA. |
+- [**anths3c/anthlab.github.io**](https://github.com/anths3c/anthlab.github.io)
+- [**anths3c/neuroforge**](https://github.com/anths3c/neuroforge)
+- [**anths3c/anthwatch-soc-lab**](https://github.com/anths3c/anthwatch-soc-lab)
+- [**anths3c/ai-security**](https://github.com/anths3c/ai-security)
+- [**jmpicon/curso-ciberseguridad-2026-27**](https://github.com/jmpicon/curso-ciberseguridad-2026-27)
+<!-- stars:end -->
 
 ## $ git log · Actividad en GitHub
 
