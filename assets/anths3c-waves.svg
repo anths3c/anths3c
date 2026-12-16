@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="222" viewBox="0 0 1000 222" role="img" aria-labelledby="title">
+<title id="title">anths3c · Anthony Zamora Martínez · Detección y análisis de amenazas</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#10091e"/><stop offset=".58" stop-color="#221039"/><stop offset="1" stop-color="#180b30"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#8536ec" stop-opacity=".64"/><stop offset="1" stop-color="#5524aa" stop-opacity="0"/></radialGradient>
+<linearGradient id="wave"><stop stop-color="#7243f8" stop-opacity="0"/><stop offset=".36" stop-color="#9061ff"/><stop offset=".7" stop-color="#d598ff"/><stop offset="1" stop-color="#8f55ff"/></linearGradient>
+<clipPath id="frame"><rect width="1000" height="222" rx="18"/></clipPath>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="1" fill="#d9baff" opacity=".17"/></pattern>
+</defs>
+<g clip-path="url(#frame)">
+<path fill="url(#bg)" d="M0 0H1000V222H0Z"/>
+<ellipse cx="760" cy="110" rx="300" ry="215" fill="url(#halo)"/>
+<path fill="url(#dots)" d="M465 0H1000V222H465Z"/>
+<g fill="none" stroke="url(#wave)" stroke-width="1.15">
+<path opacity="0.65" d="M410 42 C555 -135 635 340 778 110 S952 -86 1050 106"/>
+<path opacity="0.65" d="M410 48 C555 -122 635 329 778 109 S952 -74 1050 109"/>
+<path opacity="0.64" d="M410 54 C555 -109 635 318 778 108 S952 -62 1050 112"/>
+<path opacity="0.63" d="M410 60 C555 -96 635 307 778 107 S952 -50 1050 115"/>
+<path opacity="0.62" d="M410 66 C555 -83 635 296 778 106 S952 -38 1050 118"/>
+<path opacity="0.60" d="M410 72 C555 -70 635 285 778 105 S952 -26 1050 121"/>
+<path opacity="0.58" d="M410 78 C555 -57 635 274 778 104 S952 -14 1050 124"/>
+<path opacity="0.55" d="M410 84 C555 -44 635 263 778 103 S952 -2 1050 127"/>
+<path opacity="0.52" d="M410 90 C555 -31 635 252 778 102 S952 10 1050 130"/>
+<path opacity="0.49" d="M410 96 C555 -18 635 241 778 101 S952 22 1050 133"/>
+<path opacity="0.46" d="M410 102 C555 -5 635 230 778 100 S952 34 1050 136"/>
+<path opacity="0.42" d="M410 108 C555 8 635 219 778 99 S952 46 1050 139"/>
+<path opacity="0.39" d="M410 114 C555 21 635 208 778 98 S952 58 1050 142"/>
+<path opacity="0.35" d="M410 120 C555 34 635 197 778 97 S952 70 1050 145"/>
+<path opacity="0.31" d="M410 126 C555 47 635 186 778 96 S952 82 1050 148"/>
+<path opacity="0.27" d="M410 132 C555 60 635 175 778 95 S952 94 1050 151"/>
+<path opacity="0.31" d="M410 138 C555 73 635 164 778 94 S952 106 1050 154"/>
+<path opacity="0.35" d="M410 144 C555 86 635 153 778 93 S952 118 1050 157"/>
+<path opacity="0.39" d="M410 150 C555 99 635 142 778 92 S952 130 1050 160"/>
+<path opacity="0.42" d="M410 156 C555 112 635 131 778 91 S952 142 1050 163"/>
+<path opacity="0.46" d="M410 162 C555 125 635 120 778 90 S952 154 1050 166"/>
+<path opacity="0.49" d="M410 168 C555 138 635 109 778 89 S952 166 1050 169"/>
+<path opacity="0.52" d="M410 174 C555 151 635 98 778 88 S952 178 1050 172"/>
+<path opacity="0.55" d="M410 180 C555 164 635 87 778 87 S952 190 1050 175"/>
+<path opacity="0.58" d="M410 186 C555 177 635 76 778 86 S952 202 1050 178"/>
+<path opacity="0.60" d="M410 192 C555 190 635 65 778 85 S952 214 1050 181"/>
+<path opacity="0.62" d="M410 198 C555 203 635 54 778 84 S952 226 1050 184"/>
+<path opacity="0.63" d="M410 204 C555 216 635 43 778 83 S952 238 1050 187"/>
+<path opacity="0.64" d="M410 210 C555 229 635 32 778 82 S952 250 1050 190"/>
+<path opacity="0.65" d="M410 216 C555 242 635 21 778 81 S952 262 1050 193"/>
+<path opacity="0.65" d="M410 222 C555 255 635 10 778 80 S952 274 1050 196"/>
+</g>
+<g font-family="DejaVu Sans Mono,monospace">
+<text x="50" y="52" font-size="17" letter-spacing="3" fill="#d9bcff">ANTHONY ZAMORA MARTÍNEZ</text>
+<text x="44" y="136" font-size="86" font-weight="bold" letter-spacing="-5" fill="#faf6ff">anths<tspan fill="#c48aff">3</tspan>c</text>
+<text x="50" y="181" font-family="DejaVu Sans,sans-serif" font-size="22" fill="#e1d6f5">Detección y análisis de amenazas</text>
+</g></g></svg>
