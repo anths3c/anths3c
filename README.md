@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/editor-particle-sphere-mobile.svg">
-  <img src="./assets/editor-particle-sphere.svg" alt="Perfil de anths3c con Linux, Python, Docker y Bash animados" width="1000">
+  <source media="(max-width: 600px)" srcset="./assets/tech-orbit-mobile.svg">
+  <img src="./assets/tech-orbit-desktop.svg" alt="Perfil de anths3c con Linux, Python, Docker y Bash animados" width="1000">
 </picture>
 
 ![Linux, Wazuh y análisis de amenazas · Python y Bash · Blue Team y seguridad en IA](./assets/typing.svg)
