@@ -1,3 +1,5 @@
+[anths3c](https://github.com/anths3c/anths3c)/README.md
+
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/tech-orbit-mobile.svg">
   <img src="./assets/tech-orbit-desktop.svg" alt="Perfil de anths3c con Linux, Python, Docker y Bash animados" width="1000">
@@ -14,14 +16,14 @@
 ## $ whoami
 
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/shell-mobile.svg">
-  <img src="./assets/shell.svg" alt="Laboratorio Linux y Wazuh, objetivo SOC N1 y atardecer animado" width="1000">
+  <source media="(max-width: 600px)" srcset="./assets/valencia-cold-mobile.svg">
+  <img src="./assets/valencia-cold.svg" alt="Analista de ciberseguridad en IA · Linux y Wazuh · Objetivo SOC N1 · Valencia" width="1000">
 </picture>
 
 <details>
 <summary>Sobre mí, formación y objetivos</summary>
 
-Soy Anthony y me interesa especialmente la **ciberseguridad defensiva**. Disfruto reconstruyendo qué ha pasado en un sistema a partir de sus registros y entendiendo qué señales permiten detectar una amenaza.
+Soy Anthony y hago prácticas como **analista de ciberseguridad en IA**. Me interesa cómo detectar amenazas y proteger los sistemas de inteligencia artificial. Disfruto reconstruyendo qué ha pasado en un sistema a partir de sus registros y entendiendo qué señales permiten detectar una amenaza.
 
 En mi laboratorio de **Linux y Wazuh** analizo registros, escribo reglas de detección e investigo alertas. Uso **Python y Bash** para automatizar tareas y documento cómo compruebo mis hipótesis y qué conclusiones puedo sacar de las evidencias.
 
