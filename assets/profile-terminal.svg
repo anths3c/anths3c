@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="312" viewBox="0 0 1000 312" role="img" aria-labelledby="title desc">
+<title id="title">Formación y camino profesional de Anthony</title><desc id="desc">ASIR y DAW completados. Especialización en Ciberseguridad en CIPFP Cheste. Preparando OSCP y estudiando seguridad en IA. Objetivo de analista SOC N1 e investigación de amenazas.</desc>
+<rect x="1" y="1" width="998" height="310" rx="14" fill="#130d20" stroke="#634581"/>
+<path d="M15 1H985Q999 1 999 15V42H1V15Q1 1 15 1" fill="#21152f"/>
+<circle cx="23" cy="22" r="5" fill="#bf7caf"/><circle cx="42" cy="22" r="5" fill="#e1be87"/><circle cx="61" cy="22" r="5" fill="#a9c7aa"/>
+<g font-family="DejaVu Sans Mono,monospace">
+<text x="84" y="27" font-size="13" fill="#ccb8dd">anths3c ~ perfil y formación</text>
+<rect x="20" y="61" width="540" height="230" rx="9" stroke="#7b589c" fill="#180f27"/>
+<rect x="577" y="61" width="403" height="230" rx="9" stroke="#7b589c" fill="#180f27"/>
+<g font-size="16">
+<text x="40" y="95" fill="#c48aff">$ cat formacion.txt</text>
+<text x="40" y="133" fill="#eee3fa">ASIR + DAW</text>
+<text x="40" y="164" fill="#d8c6e8">Especialización en Ciberseguridad</text>
+<text x="40" y="193" fill="#a991be">CIPFP Cheste · en curso</text>
+<path d="M40 211H537" stroke="#4d345f"/>
+<text x="40" y="240" fill="#e5d5f2">OSCP · en preparación</text>
+<text x="40" y="268" fill="#d8c6e8">AI Security · aprendizaje continuo</text>
+<text x="598" y="95" fill="#c48aff">$ cat roadmap.txt</text>
+<text x="598" y="133" fill="#eee3fa">01 · Analista SOC N1</text>
+<text x="598" y="171" fill="#d8c6e8">02 · Investigación de amenazas</text>
+<text x="598" y="209" fill="#d8c6e8">03 · Seguridad de sistemas IA</text>
+<text x="598" y="266" fill="#a991be">Construyendo mi camino.</text>
+</g></g></svg>
