@@ -32,14 +32,71 @@ jobs:
           assert md.count(start) == md.count(end) == 1
           before, rest = md.split(start)
           _, after = rest.split(end)
-          lines = ['## $ ls · Repositorios destacados', ''] if names else []
-          lines += [f'- [**{name}**](https://github.com/{name})' for name in names[:6]]
-          if len(names) > 6:
+          from pathlib import Path
+          from html import escape
+          import json, re, urllib.request
+          
+          def network():
+              layers = [[(x, y) for y in ys] for x, ys in [(-30, (-16,16)), (0,(-30,0,30)), (30,(-16,16))]]
+              edges = ''.join(f'<path d="M{x} {y}L{u} {v}"/>' for a,b in zip(layers,layers[1:]) for x,y in a for u,v in b)
+              nodes = ''.join(f'<circle cx="{x}" cy="{y}" r="4" fill="#26163f"/>' for layer in layers for x,y in layer)
+              return '<g opacity=".55">'+edges+'</g>'+nodes
+          
+          globe = '<circle r="30"/><ellipse rx="13" ry="30"/><path d="M-30 0H30M-25 -16Q0 -9 25 -16M-25 16Q0 9 25 16"/><ellipse rx="42" ry="10" transform="rotate(-32)" stroke="#eee1ff"/>'
+          shield = '<path d="M0 -34L28 -23V-3Q28 19 0 34Q-28 19 -28 -3V-23Z"/><path d="M0 -27L21 -18V-3Q21 14 0 26Q-21 14 -21 -3V-18Z" opacity=".45"/><path d="M-34 0H-11L-6 -10L1 11L7 -4L11 0H34" stroke="#f8efff"/>'
+          chip = '<rect x="-24" y="-24" width="48" height="48" rx="8"/>'+''.join(f'<path transform="rotate({a})" d="M-12 -24v-9M0 -24v-9M12 -24v-9"/>' for a in range(0,360,90))+'<rect x="-11" y="-2" width="22" height="16" rx="3"/><path d="M-7 -2v-5a7 7 0 0 1 14 0v5M0 4v4" stroke="#fff"/>'
+          style = {
+              'anths3c/anthlab.github.io': ('Portfolio personal', 'Web · Sistemas', '#c19aff', globe),
+              'anths3c/neuroforge': ('Laboratorio de redes neuronales', 'IA · PyTorch', '#ff9dda', network()),
+              'anths3c/anthwatch-soc-lab': ('Detección y análisis de alertas', 'Linux · Wazuh', '#85eadf', shield),
+              'anths3c/ai-security': ('Apuntes de seguridad en IA', 'IA · TryHackMe', '#ffd198', chip),
+          }
+          
+          def short(s,n):
+              return escape(s if len(s)<=n else s[:n-1]+'…')
+          
+          def card(name):
+              owner,repo = name.split('/')
+              desc,tag,color,art = style.get(name, ('Repositorio de '+owner,'GitHub','#c19aff',globe))
+              return f"""<svg xmlns="http://www.w3.org/2000/svg" width="370" height="150" viewBox="0 0 370 150" font-family="DejaVu Sans,sans-serif">
+          <title>{name}</title>
+          <defs>
+          <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#110d1d"/><stop offset="1" stop-color="#26143d"/></linearGradient>
+          <radialGradient id="halo"><stop stop-color="{color}" stop-opacity=".21"/><stop offset="1" stop-color="{color}" stop-opacity="0"/></radialGradient>
+          <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r=".8" fill="#bb97ef" opacity=".29"/></pattern>
+          </defs>
+          <rect x="3" y="5" width="364" height="140" rx="14" fill="url(#bg)" stroke="#715292"/>
+          <rect x="234" y="6" width="130" height="135" rx="14" fill="url(#grid)"/>
+          <circle cx="310" cy="78" r="55" fill="url(#halo)"/>
+          <g transform="translate(310 78)" stroke="{color}" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{art}</g>
+          <path transform="translate(28 29)" d="M0 -8L2 -2.6L8 -2.6L3.2 1L5 7L0 3.6L-5 7L-3.2 1L-8 -2.6L-2 -2.6Z" fill="{color}"/>
+          <text x="44" y="34" fill="{color}" font-family="DejaVu Sans Mono,monospace" font-size="13">{short(owner,24)} /</text>
+          <text x="20" y="65" font-size="19" font-weight="bold" fill="#faf7ff">{short(repo,20)}</text>
+          <text x="20" y="89" font-size="13.5" fill="#e1d5f3">{short(desc,32)}</text>
+          <rect x="20" y="105" width="{len(tag)*8+20}" height="24" rx="7" fill="{color}" fill-opacity=".12"/>
+          <text x="30" y="122" font-family="DejaVu Sans Mono,monospace" font-size="13" fill="{color}">{tag}</text>
+          </svg>
+          """
+          
+          folder = Path('assets/starred')
+          folder.mkdir(parents=True, exist_ok=True)
+          for old in folder.glob("[1-6].svg"):
+              old.unlink()
+          lines = ['## $ ls · Repositorios destacados', '', '<p align="center">'] if names else []
+          for i,name in enumerate(names[:6],1):
+              file = folder / f'{i}.svg'
+              file.write_text(card(name))
+              lines.append(f'<a href="https://github.com/{name}"><img src="./{file}" alt="{name}" width="370"></a>')
+          if names:
+              lines.append('</p>')
+          if len(names)>6:
               lines += ['', '[Ver todas las estrellas](https://github.com/anths3c?tab=stars)']
           path.write_text(before + '\n'.join([start, *lines, end]) + after)
           PY
-          git diff --quiet -- README.md && exit 0
+          git add README.md
+          git add -A -- assets/starred/
+          git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Sincroniza las estrellas públicas de anths3c' -- README.md
+          git commit -m 'Sincroniza las estrellas públicas de anths3c'
           git push origin HEAD:main
