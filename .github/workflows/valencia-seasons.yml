@@ -1,0 +1,28 @@
+name: Valencia seasons
+on:
+  schedule:
+    - cron: '17 5 1 * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  season:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Select Valencia scene
+        run: |
+          case "$(TZ=Europe/Madrid date +%m)" in
+            12|01|02) scene=cold ;;
+            03|04|05) scene=bloom ;;
+            06|07|08) scene=sunset ;;
+            *) scene=autumn ;;
+          esac
+          sed -Ei "s@assets/valencia-(cold|bloom|sunset|autumn)(-mobile)?\.svg@assets/valencia-$scene\2.svg@g" README.md
+          git diff --quiet -- README.md && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Valencia · $scene" -- README.md
+          git push origin HEAD:main
