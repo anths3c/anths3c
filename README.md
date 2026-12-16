@@ -1,5 +1,3 @@
-[anths3c](https://github.com/anths3c/anths3c)/README.md
-
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/tech-orbit-mobile.svg">
   <img src="./assets/tech-orbit-desktop.svg" alt="Perfil de anths3c con Linux, Python, Docker y Bash animados" width="1000">
@@ -8,9 +6,9 @@
 ![Linux, Wazuh y análisis de amenazas · Python y Bash · Blue Team y seguridad en IA](./assets/typing.svg)
 
 <p align="center">
-<a href="https://www.linkedin.com/in/anthony-zamora-mart%C3%ADnez-5382b9235/"><img alt="LinkedIn · Anthony Zamora" src="https://img.shields.io/badge/LinkedIn-Anthony_Zamora-75469E?style=flat-square"/></a>
+<a href="https://www.linkedin.com/in/anthony-zamora-mart%C3%ADnez-5382b9235/"><img alt="LinkedIn de Anthony Zamora" src="./assets/link-linkedin.svg" height="32"></a>
 &nbsp;
-<a href="https://github.com/anths3c?tab=repositories"><img alt="Explorar mis repositorios" src="https://img.shields.io/badge/GitHub-Repositorios-4E2D6D?style=flat-square&amp;logo=github&amp;logoColor=E1D6F5"/></a>
+<a href="https://github.com/anths3c?tab=repositories"><img alt="Explorar mis repositorios" src="./assets/link-repos.svg" height="32"></a>
 </p>
 
 ## $ whoami
@@ -40,6 +38,15 @@ Soy técnico superior en **ASIR y DAW**. Curso la especialización en Cibersegur
 <tr><td width="50%" valign="top"><code>├─ programación/</code><br><br><a href="https://github.com/anths3c/python-fundamentals"><img height="38" alt="Python" title="Python" src="https://skillicons.dev/icons?i=python"></a> &nbsp; <a href="https://github.com/anths3c/anthwatch-soc-lab"><img height="38" alt="Bash" title="Bash" src="https://skillicons.dev/icons?i=bash"></a> &nbsp; <a href="https://github.com/anths3c/vigia-anthwatch"><img height="38" alt="FastAPI" title="FastAPI" src="https://skillicons.dev/icons?i=fastapi"></a><br><sub>Python · Bash · FastAPI</sub></td><td width="50%" valign="top"><code>├─ IA local/</code><br><br><a href="https://github.com/anths3c/anthwatch-triage-agent"><img height="38" alt="Ollama" title="Ollama" src="https://img.shields.io/badge/Ollama-322047?style=for-the-badge&amp;logo=ollama"></a><br><sub>Ollama</sub></td></tr>
 <tr><td width="50%" valign="top"><code>├─ detección_y_análisis/</code><br><br><a href="https://github.com/anths3c/anthwatch-soc-lab"><img height="28" alt="MITRE ATT&CK" title="MITRE ATT&CK" src="https://img.shields.io/badge/MITRE%20ATT%26CK-322047?style=for-the-badge"></a> &nbsp; <a href="https://github.com/anths3c/anthwatch-soc-lab"><img height="28" alt="SIEM" title="SIEM" src="https://img.shields.io/badge/SIEM-322047?style=for-the-badge"></a><br><sub>Correlación de alertas y análisis de registros</sub></td><td width="50%" valign="top"><code>├─ acceso_y_registros/</code><br><br><a href="https://github.com/anths3c/anthwatch-soc-lab"><img height="28" alt="SSH" title="SSH" src="https://img.shields.io/badge/SSH-322047?style=for-the-badge"></a> &nbsp; <a href="https://github.com/anths3c/anthwatch-soc-lab"><img height="28" alt="rsyslog" title="rsyslog" src="https://img.shields.io/badge/rsyslog-322047?style=for-the-badge"></a><br><sub>Acceso remoto y recogida de eventos</sub></td></tr>
 </table>
+
+## $ ls · Repositorios destacados
+
+| Repositorio | Qué encontrarás |
+| :--- | :--- |
+| [**Anthwatch SOC Lab**](https://github.com/anths3c/anthwatch-soc-lab) | Cómo detecto con Wazuh un acceso SSH correcto tras varios intentos fallidos y compruebo que la regla funciona. |
+| [**Anthwatch Triage Agent**](https://github.com/anths3c/anthwatch-triage-agent) | Prototipo en Python que usa Qwen3 en local para analizar alertas SSH simuladas. |
+| [**Vigía**](https://github.com/anths3c/vigia-anthwatch) | Aplicación web con FastAPI y SQLite para investigar incidencias, tomar notas y seguir cada caso. |
+| [**AI Security**](https://github.com/anths3c/ai-security) | Mis apuntes y ejercicios sobre aprendizaje automático, redes neuronales y seguridad en IA. |
 
 ## $ git log · Actividad en GitHub
 
