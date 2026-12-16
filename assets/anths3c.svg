@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="222" viewBox="0 0 1000 222" role="img" aria-labelledby="title">
+<title id="title">anths3c · Anthony Zamora Martínez · Detección y análisis de amenazas</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#081424"/><stop offset="1" stop-color="#102d42"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#7eeaff" stroke-opacity=".09" fill="none"/></pattern>
+</defs>
+<rect width="1000" height="222" rx="18" fill="url(#bg)"/>
+<rect width="1000" height="222" rx="18" fill="url(#grid)"/>
+<g font-family="DejaVu Sans Mono,monospace" fill="#63f4d0">
+<text x="46" y="52" font-size="17" letter-spacing="3">ANTHONY ZAMORA MARTÍNEZ</text>
+<text x="41" y="134" font-size="82" font-weight="bold" letter-spacing="-5" fill="#f3f8ff">anths<tspan fill="#63f4d0">3</tspan>c</text>
+<path d="M368 134h39" stroke="#63f4d0" stroke-width="7"/>
+<text x="47" y="181" font-family="DejaVu Sans,sans-serif" font-size="22" fill="#cbdeef">Detección y análisis de amenazas</text>
+<g transform="translate(760 110)">
+<g stroke="#78cce1" stroke-opacity=".26" fill="none"><circle r="154"/><circle r="121"/><circle r="87"/><circle r="52"/><path d="M-205 0H205M0-110V112"/></g>
+<path d="M-198 0H-132l12-22 12 44 12-22h24l12-22 12 44 12-22h24L0-22l12 44L24 0h46l18-61 20 113 15-52h75" fill="none" stroke="#63f4d0" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="88" cy="-61" r="15" opacity=".18"/><circle cx="88" cy="-61" r="6"/>
+<text x="-105" y="88" font-size="15" letter-spacing="2">SSH / REGLA 100100</text>
+</g></g></svg>
