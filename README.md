@@ -1,4 +1,4 @@
-![anths3c · Anthony Zamora Martínez · Ciberseguridad, Blue Team y seguridad en IA](./assets/profile-editor-animated.svg)
+![anths3c · Anthony Zamora Martínez · Ciberseguridad, Blue Team y seguridad en IA](./assets/profile-editor-tux.svg)
 
 <p align="center">
 <a href="https://www.linkedin.com/in/anthony-zamora-mart%C3%ADnez-5382b9235/"><img alt="LinkedIn · Anthony Zamora" src="https://img.shields.io/badge/LinkedIn-Anthony_Zamora-75469E?style=flat-square"/></a>
@@ -51,3 +51,5 @@ Las insignias enlazan a mis repositorios relacionados con cada tecnología.
 [![Contribuciones diarias de anths3c durante los últimos 30 días](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=anths3c&days=30&bg_color=180b30&color=e1d6f5&line=c48aff&point=faf6ff&area=true&area_color=8536ec&hide_border=true&custom_title=Contribuciones%20diarias%20%C2%B7%20%C3%9Altimos%2030%20d%C3%ADas)](https://github.com/anths3c#js-contribution-activity-description)
 
 [Ver el calendario anual en GitHub ↗](https://github.com/anths3c#js-contribution-activity-description)
+
+<!-- Silueta de Linux de Simple Icons (simple-icons/simple-icons). Animación de partículas propia. -->
