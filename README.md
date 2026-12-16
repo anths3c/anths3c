@@ -46,7 +46,6 @@ Soy técnico superior en **ASIR y DAW**. Curso la especialización en Cibersegur
 - [**anths3c/neuroforge**](https://github.com/anths3c/neuroforge)
 - [**anths3c/anthwatch-soc-lab**](https://github.com/anths3c/anthwatch-soc-lab)
 - [**anths3c/ai-security**](https://github.com/anths3c/ai-security)
-- [**jmpicon/curso-ciberseguridad-2026-27**](https://github.com/jmpicon/curso-ciberseguridad-2026-27)
 <!-- stars:end -->
 
 ## $ git log · Actividad en GitHub
