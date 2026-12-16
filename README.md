@@ -1,4 +1,7 @@
-![anths3c · Tux y perfil de Anthony Zamora Martínez. Ciberseguridad defensiva en Valencia.](./assets/editor.svg)
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/editor-mobile.svg">
+  <img src="./assets/editor-live.svg" alt="Perfil de anths3c con Tux animado y formación en ciberseguridad" width="1000">
+</picture>
 
 ![Linux, Wazuh y análisis de amenazas · Python y Bash · Blue Team y seguridad en IA](./assets/typing.svg)
 
@@ -10,7 +13,10 @@
 
 ## $ whoami
 
-![Laboratorio de Linux y Wazuh con vistas a un atardecer en Valencia. Objetivo profesional de analista SOC N1.](./assets/shell.svg)
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/shell-mobile.svg">
+  <img src="./assets/shell.svg" alt="Laboratorio Linux y Wazuh, objetivo SOC N1 y atardecer animado" width="1000">
+</picture>
 
 <details>
 <summary>Sobre mí, formación y objetivos</summary>
