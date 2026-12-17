@@ -43,10 +43,10 @@ Soy técnico superior en **ASIR y DAW**. Curso la especialización en Cibersegur
 ## $ ls · Repositorios destacados
 
 <p align="center">
-<a href="https://github.com/anths3c/anthlab.github.io"><img src="./assets/starred/1.svg" alt="anths3c/anthlab.github.io" width="370"></a>
-<a href="https://github.com/anths3c/neuroforge"><img src="./assets/starred/2.svg" alt="anths3c/neuroforge" width="370"></a>
-<a href="https://github.com/anths3c/anthwatch-soc-lab"><img src="./assets/starred/3.svg" alt="anths3c/anthwatch-soc-lab" width="370"></a>
-<a href="https://github.com/anths3c/ai-security"><img src="./assets/starred/4.svg" alt="anths3c/ai-security" width="370"></a>
+<a href="https://github.com/anths3c/ai-security"><img src="./assets/starred/1.svg" alt="anths3c/ai-security" width="370"></a>
+<a href="https://github.com/anths3c/anths3c.github.io"><img src="./assets/starred/2.svg" alt="anths3c/anths3c.github.io" width="370"></a>
+<a href="https://github.com/anths3c/neuroforge"><img src="./assets/starred/3.svg" alt="anths3c/neuroforge" width="370"></a>
+<a href="https://github.com/anths3c/anthwatch-soc-lab"><img src="./assets/starred/4.svg" alt="anths3c/anthwatch-soc-lab" width="370"></a>
 </p>
 <!-- stars:end -->
 
